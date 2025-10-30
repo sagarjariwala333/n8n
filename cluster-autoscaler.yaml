@@ -36,7 +36,7 @@ spec:
             - --expander=least-waste
             - --balance-similar-node-groups
             - --skip-nodes-with-system-pods=false
-            - --nodes=1:4:<CLUSTER_NAME>
+            - --nodes=1:4:n8n-auto-scale
           env:
             - name: AWS_REGION
               value: ap-south-1
